@@ -1,0 +1,10 @@
+101|Rahim Ahmed|32|Male|Robbery|Under Investigation
+102|Karim Hasan|28|Male|Cyber Fraud|Wanted
+103|Nusrat Jahan|26|Female|Identity Theft|Arrested
+104|Sadia Islam|35|Female|Money Laundering|Under Investigation
+105|Imran Hossain|40|Male|Illegal Arms Possession|On Bail
+106|Fahim Rahman|29|Male|Vehicle Theft|Open
+107|Mitu Akter|31|Female|Document Forgery|Wanted
+108|Sabbir Khan|37|Male|Drug Trafficking|Under Investigation
+109|Tania Sultana|24|Female|Online Scam|Arrested
+110|Rafiq Uddin|45|Male|Extortion|On Bail
